@@ -1,0 +1,6 @@
+{
+  "name": "Lingkar Bumi — Gerakan Minim Sampah & Katalog Upcycle",
+  "description": "Pusat edukasi gaya hidup minim sampah, panduan pemanfaatan barang bekas, kalkulator jejak sampah harian, dan katalog produk upcycle perajin lokal Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
